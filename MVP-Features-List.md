@@ -1,4 +1,4 @@
-## 1. Live Chat
+## 1. Live Chat (Bonus)
 * **C**reate - Create a live chat session
 * **R**ead - View and read message
 * **U**pdate - Sending a message
@@ -10,6 +10,13 @@
 * **R**ead - Read lists of channels and messages within channel
 * **U**pdate - Update channel by changing name, adding members, muting, changing notification sound/setting (see #6), leaving channel
 * **D**elete - Delete channel (if permissible, typically only the channel creator or other admins)
+
+## 3. Channel Messages
+* **C**reate - Create channel message
+* **R**ead - View and read channel messages
+* **U**pdate - Editing sent message, changing notification sound/setting (see #7)
+* **D**elete - Delete sent message
+
 
 ## 3. Direct Message
 * **C**reate - Create a message
