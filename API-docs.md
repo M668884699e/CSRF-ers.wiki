@@ -1,5 +1,3 @@
-# API Templates
-
 ## Users
 * **GET** - /users
     * Get all users
