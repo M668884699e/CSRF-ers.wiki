@@ -56,6 +56,8 @@
     * Get all messages in a DirectMessageRoom
 * **POST** - /dmr
     * Create new DirectMessageRoom
+* **PUT/PATCH** - /dmr/:dmrId
+    * Update DirectMessageRoom settings
 * **DELETE** - /dmr/:dmrId
     * Delete DirectMessageRoom
 
