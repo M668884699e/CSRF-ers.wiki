@@ -1,119 +1,79 @@
 # API Documentation
 
 ## Users
-
-__GET__ - /users
-
-Get all users
-
-__GET__ - /users/:userId
-
-Get user by id
-
-__GET__ - /users/:userId/messages
-
-Get all user messages
-
-__GET__ - /user/:userId/dmr
-
-Get all DirectMessageRooms user is part of
-
-__GET__ - /user/:userId/channels
-
-Get all Channels user is part of
-
-__POST__ - /users
-
-Create new user
-
-__PUT/PATCH__ - /users/:userId
-
-Update user information (username, first/last name, email, etc.)
-
-__DELETE__ - /users/:userId
-
-Delete user
+* **GET** - /users
+    * Get all users
+* **GET** - /users/:userId
+    * Get user by id
+* **GET** - /users/:userId/messages
+    * Get all user messages
+* **GET** - /user/:userId/dmr
+    * Get all DirectMessageRooms user is part of
+* **GET** - /user/:userId/channels
+    * Get all Channels user is part of
+* **POST** - /users
+    * Create new user
+* **PUT/PATCH** - /users/:userId
+    * Update user information (username, first/last name, email, etc.)
+* **DELETE** - /users/:userId
+    * Delete user
 
 
 ## Messages
-
-__POST__ - /messages
-
-Create new message
-__PUT/PATCH__ - /messages/:messageId
-Update sent message
-
-__DELETE__ - /messages/:messageId
-Delete message
+* **POST** - /messages
+    * Create new message
+* **PUT/PATCH** - /messages/:messageId
+    * Update sent message
+* **DELETE** - /messages/:messageId
+    * Delete message
 
 
-**Channels**
-
-__GET__ - /channels
-Get all channels
-
-__GET__ - /channels/:channelId
-Get channel by id
-
-__GET__ - /channels/:channelId/users
-Get all channel users
-
-__GET__ - /channels/:channelId/messages
-Get all channel messages
-
-__POST__ - /channels
-Create a new channel
-
-__POST__ - /channels/:channelId/users/:userId
-Add a new user to the channel
-
-__PUT/PATCH__ - /channels/:channelId
-Update channel settings
-
-__DELETE__ - /channels/:channelId
-Delete channel
+## Channels
+* **GET** - /channels
+    * Get all channels
+* **GET** - /channels/:channelId
+    * Get channel by id
+* **GET** - /channels/:channelId/users
+    * Get all channel users
+* **GET** - /channels/:channelId/messages
+    * Get all channel messages
+* **POST** - /channels
+    * Create a new channel
+* **POST** - /channels/:channelId/users/:userId
+    * Add a new user to the channel
+* **PUT/PATCH** - /channels/:channelId
+    * Update channel settings
+* **DELETE** - /channels/:channelId
+    * Delete channel
 
 
 ## DirectMessageRooms
+* **GET** - /dmr
+    * Get all DirectMessageRooms
+* **GET** - /dmr/:dmrId
+    * Get DirectMessageRoom by id
+* **GET** - /dmr/:dmrId/users
+    * Get all users in DirectMessageRooms
+* **GET** - /dmr/:dmrId/messages
+    * Get all messages in a DirectMessageRoom
+* **PUT/PATCH** - /dmr/:dmrId/messages/:messageId
+    * Edit a sent message
+* **POST** - /dmr
+    * Create new DirectMessageRoom
+* **DELETE** - /dmr/:dmrId
+    * Delete DirectMessageRoom
 
-__GET__ - /dmr
-Get all DirectMessageRooms
-
-__GET__ - /dmr/:dmrId
-Get DirectMessageRoom by id
-
-__GET__ - /dmr/:dmrId/users
-Get all users in DirectMessageRooms
-
-__GET__ - /dmr/:dmrId/messages
-Get all messages in a DirectMessageRoom
-
-__POST__ - /dmr
-Create new DirectMessageRoom
-
-__DELETE__ - /dmr/:dmrId
-Delete DirectMessageRoom
 
 
 ## Live Chat(Bonus)
-
-__GET__ - /chats/:chatId
-Read all messages in a live chat
-
-__POST__ - /chats
-Create a live chat session
-
-__POST__ - /chats/:chatId
-Create a live chat message
-
-__DELETE__ - chats/:chatId
-Delete a Live chat session
-
-## Search Messages(Bonus)
-
-__GET__ - /search/?keyword
-Read all messages of a search
-
+* **GET** - /chats/:chatId
+    * Read all messages in a live chat
+* **POST** - /chats
+    * Create a live chat session
+* **POST** - /chats/:chatId
+    * Create a live chat message
+* **DELETE** - chats/:chatId
+    * Delete a Live chat session
 
 ## Notifications (Bonus)
 
