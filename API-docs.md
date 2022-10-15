@@ -40,6 +40,7 @@ Delete user
 __POST__ - /messages
 
 Create new message
+
 __PUT/PATCH__ - /messages/:messageId
 
 Update sent message
