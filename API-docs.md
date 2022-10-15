@@ -133,6 +133,7 @@ Delete a Live chat session
 ## Search Messages(Bonus)
 
 __GET__ - /search/?keyword
+
 Read all messages of a search
 
 ## Notifications (Bonus)
