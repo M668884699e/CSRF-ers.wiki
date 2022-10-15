@@ -1,84 +1,124 @@
-Users
-GET - /users
+# API Templates
+
+## Users
+
+__GET__ - /users
+
 Get all users
-GET - /users/:userId
+
+__GET__ - /users/:userId
+
 Get user by id
-GET - /users/:userId/messages
+
+__GET__ - /users/:userId/messages
+
 Get all user messages
-GET - /user/:userId/dmr
+
+__GET__ - /user/:userId/dmr
+
 Get all DirectMessageRooms user is part of
-GET - /user/:userId/channels
+
+__GET__ - /user/:userId/channels
+
 Get all Channels user is part of
-POST - /users
+
+__POST__ - /users
+
 Create new user
-PUT/PATCH - /users/:userId
+
+__PUT/PATCH__ - /users/:userId
+
 Update user information (username, first/last name, email, etc.)
-DELETE - /users/:userId
+
+__DELETE__ - /users/:userId
+
 Delete user
 
 
-Messages
-POST - /messages
+## Messages
+
+__POST__ - /messages
+
 Create new message
-PUT/PATCH - /messages/:messageId
+__PUT/PATCH__ - /messages/:messageId
 Update sent message
-DELETE - /messages/:messageId
+
+__DELETE__ - /messages/:messageId
 Delete message
 
 
-Channels
-GET - /channels
+**Channels**
+
+__GET__ - /channels
 Get all channels
-GET - /channels/:channelId
+
+__GET__ - /channels/:channelId
 Get channel by id
-GET - /channels/:channelId/users
+
+__GET__ - /channels/:channelId/users
 Get all channel users
-GET - /channels/:channelId/messages
+
+__GET__ - /channels/:channelId/messages
 Get all channel messages
-POST - /channels
+
+__POST__ - /channels
 Create a new channel
-POST - /channels/:channelId/users/:userId
+
+__POST__ - /channels/:channelId/users/:userId
 Add a new user to the channel
-PUT/PATCH - /channels/:channelId
+
+__PUT/PATCH__ - /channels/:channelId
 Update channel settings
-DELETE - /channels/:channelId
+
+__DELETE__ - /channels/:channelId
 Delete channel
 
 
-DirectMessageRooms
-GET - /dmr
+## DirectMessageRooms
+
+__GET__ - /dmr
 Get all DirectMessageRooms
-GET - /dmr/:dmrId
+
+__GET__ - /dmr/:dmrId
 Get DirectMessageRoom by id
-GET - /dmr/:dmrId/users
+
+__GET__ - /dmr/:dmrId/users
 Get all users in DirectMessageRooms
-GET - /dmr/:dmrId/messages
+
+__GET__ - /dmr/:dmrId/messages
 Get all messages in a DirectMessageRoom
-POST - /dmr
+
+__POST__ - /dmr
 Create new DirectMessageRoom
-DELETE - /dmr/:dmrId
+
+__DELETE__ - /dmr/:dmrId
 Delete DirectMessageRoom
 
 
+## Live Chat(Bonus)
 
-Live Chat(Bonus)
-GET - /chats/:chatId
+__GET__ - /chats/:chatId
 Read all messages in a live chat
-POST - /chats
+
+__POST__ - /chats
 Create a live chat session
-POST - /chats/:chatId
+
+__POST__ - /chats/:chatId
 Create a live chat message
-DELETE - chats/:chatId
+
+__DELETE__ - chats/:chatId
 Delete a Live chat session
 
+## Search Messages(Bonus)
 
-Search Messages(Bonus)
-GET - /search/?keyword
+__GET__ - /search/?keyword
 Read all messages of a search
 
 
-Notifications (Bonus)
-GET /notifications/:notificationId
+## Notifications (Bonus)
+
+__GET__ /notifications/:notificationId
 Read the symbol notification
-PUT/PATCH /notifications/:notificationId
+
+__PUT/PATCH__ /notifications/:notificationId
 Update: remove notification symbol once read as seen, change notification sound, change notification settings.
