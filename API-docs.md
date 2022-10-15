@@ -1,4 +1,4 @@
-# API Templates
+# API Documentation
 
 ## Users
 
