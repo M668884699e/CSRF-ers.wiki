@@ -1,15 +1,13 @@
 ## 1. Channels
 * CREATE
-    * As a logged in user, I would like to be able to create a channel to send messages and invite others to join
+    * As a logged in user, I would like to be able to create a channel and invite others to join
     * Acceptance Criteria: I should be able to…
         * Customize channel name, channel description, toggle channel settings like privacy, and share link to the channel
 
 * READ
-    * As a logged in user, I want to be able to see every user's messages.
+    * As a logged in user, I want to be able to see every member of the channel
     * Acceptance Criteria: I should be able to...
-        * Read messages in chronological order
-        * View conversations details to see current members of channel and channel about page
-        *  Copy channel name and channel link
+        * View all the members of the channel
 
 * UPDATE
     * As a logged in user, I want to be able to change the channel settings and customization such as channel name
@@ -25,8 +23,31 @@
         * Click a button that lets me leave the channel
         * Click a button that lets me delete the channel (if I have permission)
 
+## 2. Channel Messages
+* CREATE
+    * As a logged in user, I would like to be able to send messages to other channel member's
+    * Acceptance Criteria: I should be able to...
+        * Create a message/video clip/audio clip to send
+        * Customize message with styling
+        * Send attachments
+* READ
+    * As a logged in user, I want to be able to see the other channel member's messages
+    * Acceptance Criteria: I should be able to...
+        * Read messages in chronological order
+* UPDATE
+    * As a logged in user, I want to be able to change the conversations settings
+    * Acceptance Criteria: I should be able to...
+        * Star channel (pin channel)
+        * Change conversation notifications
+        * Mute conversation
+* DELETE
+    * As a logged in user, I want to be able to delete my channel conversation
+    * Acceptance Criteria: I should be able to...
+        * Delete a sent message
 
-## 2. Direct Messages
+
+
+## 3. Direct Messages
 * CREATE
     * As a logged in user, I would like to be able to send messages to other users
     * Acceptance Criteria: I should be able to...
@@ -46,10 +67,10 @@
 * DELETE
     * As a logged in user, I want to be able to delete the direct message conversation
     * Acceptance Criteria: I should be able to...
-        * Click a button that lets me delete the conversation
+        * Delete a sent message
+        * Delete the conversation
 
-
-## 3. Live Chat
+## 4. Live Chat
 * CREATE
     * As a logged in user, I would like to be able to interact with customer service for the website
     * Acceptance Criteria: I should be able to…
@@ -70,7 +91,7 @@
     * Acceptance Criteria: I should be able to...
         * Click a button that lets me leave the live chat
 
-## 4. Teams or multi-person DM
+## 5. Teams or multi-person DM
 * CREATE
     * As a logged in user, I would like to be able to send messages to multiple users
     * Acceptance Criteria: I should be able to...
