@@ -53,6 +53,7 @@ Delete message
 ## Channels
 
 __GET__ - /channels
+
 Get all channels
 
 __GET__ - /channels/:channelId
