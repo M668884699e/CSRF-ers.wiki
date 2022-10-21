@@ -1,5 +1,6 @@
 # Homepage
-```state: {
+```
+state: {
     session: {}
     channels: {}
     currentChannel: {}
@@ -12,7 +13,8 @@
 ```
 
 # Signup
-```state: {
+```
+state: {
     session: {
         user: {
             id: Integer
@@ -33,7 +35,8 @@
 ``` 
 
 # Login
-```state: {
+```
+state: {
     session: {
         user: {
             id: Integer
@@ -188,7 +191,8 @@
 ``` 
 
 # Logout
-```state: {
+```
+state: {
     session: {}
     channels: {}
     currentChannel: {}
@@ -201,7 +205,8 @@
 ```
  
 // Direct Message Conversation Created
-```state: {
+```
+state: {
     session: {
         user: {
             id: Integer
@@ -261,7 +266,8 @@
 ```
  
 # Channel Created
-```state: {
+```
+state: {
     session: {
         user: {
             id: Integer
@@ -314,7 +320,8 @@
 ```
  
 # Live Chat Session Created -- Bonus, do later
-```state: {
+```
+state: {
     user: {
         id: Integer
         userName: String
