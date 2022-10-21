@@ -1,5 +1,5 @@
-`// Homepage
-state: {
+// Homepage
+```state: {
     session: {}
     channels: {}
     currentChannel: {}
@@ -9,9 +9,10 @@ state: {
         // Bonus: Do later
     }
 }
- 
+```
+
 // Signup
-state: {
+```state: {
     session: {
         user: {
             id: Integer
@@ -29,9 +30,10 @@ state: {
         // Bonus: Do later
     }
 }
- 
+``` 
+
 // Login
-state: {
+```state: {
     session: {
         user: {
             id: Integer
@@ -64,7 +66,7 @@ state: {
             channelId: Integer
             channelName: String
             ownerId: Integer
-users: {
+            users: {
             userId: {
                 id: Integer
                 userName: String
@@ -183,9 +185,10 @@ users: {
         // Bonus: Do later
     }
 }
- 
+``` 
+
 // Logout
-state: {
+```state: {
     session: {}
     channels: {}
     currentChannel: {}
@@ -195,10 +198,10 @@ state: {
         // Bonus: Do later
     }
 }
- 
+```
  
 // Direct Message Conversation Created
-state: {
+```state: {
     session: {
         user: {
             id: Integer
@@ -255,10 +258,10 @@ state: {
     }
     // Make newly created conversation the current dmr
 }
- 
+```
  
 // Channel Created
-state: {
+```state: {
     session: {
         user: {
             id: Integer
@@ -308,10 +311,10 @@ state: {
         ]
     }
 }
- 
+```
  
 // Live Chat Session Created -- Bonus, do later
-state: {
+```state: {
     user: {
         id: Integer
         userName: String
@@ -346,4 +349,4 @@ state: {
         created_at: Date
     }
 }
-`
+```
