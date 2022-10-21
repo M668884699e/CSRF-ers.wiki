@@ -135,50 +135,48 @@ state: {
         }
     }
     currentDmr: {
-        dmrId: {
-            dmrId: Integer
-            dmrName: Array
-            dmrUsers: {
-                dmrUserId: {
-                    user: {
-                        id: Integer
-                        userName: String
-                        email: String
-                        firstName: String
-                        lastName: String
-                    }
-                }
-                dmrUserId: {
-                    user: {
-                        id: Integer
-                        userName: String
-                        email: String
-                        firstName: String
-                        lastName: String
-                    }
+        dmrId: Integer
+        dmrName: Array
+        dmrUsers: {
+            dmrUserId: {
+                user: {
+                    id: Integer
+                    userName: String
+                    email: String
+                    firstName: String
+                    lastName: String
                 }
             }
-            messages: [
-                messageId: {
-                    messageId: Integer
-                    message: String
-                    senderId: Integer
-                    channelId: Integer
-                    dmrId: Integer
-                    created_at: Date
-                },
-                messageId: {
-                    messageId: Integer
-                    message: String
-                    senderId: Integer
-                    channelId: Integer
-                    dmrId: Integer
-                    created_at: Date
+            dmrUserId: {
+                user: {
+                    id: Integer
+                    userName: String
+                    email: String
+                    firstName: String
+                    lastName: String
                 }
-            ]
-            notifications: {
-                // Bonus: Do later
             }
+        }
+        messages: [
+            messageId: {
+                messageId: Integer
+                message: String
+                senderId: Integer
+                channelId: Integer
+                dmrId: Integer
+                created_at: Date
+            },
+            messageId: {
+                messageId: Integer
+                message: String
+                senderId: Integer
+                channelId: Integer
+                dmrId: Integer
+                created_at: Date
+            }
+        ]
+        notifications: {
+            // Bonus: Do later
         }
     }
     notifications: {
