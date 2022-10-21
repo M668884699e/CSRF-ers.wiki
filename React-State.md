@@ -1,4 +1,4 @@
-// Homepage
+# Homepage
 ```state: {
     session: {}
     channels: {}
@@ -11,7 +11,7 @@
 }
 ```
 
-// Signup
+# Signup
 ```state: {
     session: {
         user: {
@@ -32,7 +32,7 @@
 }
 ``` 
 
-// Login
+# Login
 ```state: {
     session: {
         user: {
@@ -187,7 +187,7 @@
 }
 ``` 
 
-// Logout
+# Logout
 ```state: {
     session: {}
     channels: {}
@@ -260,7 +260,7 @@
 }
 ```
  
-// Channel Created
+# Channel Created
 ```state: {
     session: {
         user: {
@@ -313,7 +313,7 @@
 }
 ```
  
-// Live Chat Session Created -- Bonus, do later
+# Live Chat Session Created -- Bonus, do later
 ```state: {
     user: {
         id: Integer
