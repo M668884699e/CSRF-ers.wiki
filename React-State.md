@@ -199,7 +199,7 @@ state: {
 }
 ```
  
-// Direct Message Conversation Created
+# Direct Message Conversation Created
 ```
 state: {
     session: {
