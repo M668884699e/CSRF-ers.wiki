@@ -65,11 +65,10 @@ state: {
         }
     }
     currentChannel: {
-        channelId: {
-            channelId: Integer
-            channelName: String
-            ownerId: Integer
-            users: {
+        channelId: Integer
+        channelName: String
+        ownerId: Integer
+        users: {
             userId: {
                 id: Integer
                 userName: String
@@ -84,28 +83,26 @@ state: {
                 firstName: String
                 lastName: String
             }
-        }
-            messages: [
-                messageId: {
-                    messageId: Integer
-                    message: String
-                    senderId: Integer
-                    channelId: Integer
-                    dmrId: Integer
-                    created_at: Date
-                },
-                messageId: {
-                    messageId: Integer
-                    message: String
-                    senderId: Integer
-                    channelId: Integer
-                    dmrId: Integer
-                    created_at: Date
-                }
-            ]
-            notifications: {
+        messages: [
+            messageId: {
+                messageId: Integer
+                message: String
+                senderId: Integer
+                channelId: Integer
+                dmrId: Integer
+                created_at: Date
+            },
+            messageId: {
+                messageId: Integer
+                message: String
+                senderId: Integer
+                channelId: Integer
+                dmrId: Integer
+                created_at: Date
+            }
+        ]
+        notifications: {
                 // Bonus: Do later
-            }
         }
     }
     dmr: {
