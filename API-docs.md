@@ -8,7 +8,7 @@
 * **GET** - /user/:userId/dmr
     * Get all DirectMessageRooms user is part of
 * **GET** - /user/:userId/channels
-    * Get all Channels user is part of
+    * Get all Channels user is a part of
 * **POST** - /users
     * Create new user
 * **PUT/PATCH** - /users/:userId
