@@ -1,5 +1,5 @@
 Database Schema Diagram for Slack Clone:
 
-![CSRFers](https://user-images.githubusercontent.com/16549165/197363229-9449d124-8062-4149-b420-48bf7856e8c2.png)
+![CSRF-ers (v2)](https://user-images.githubusercontent.com/16549165/197426707-66ea8cc6-d3e7-47f9-b343-6e708027d2be.png)
 
-Link to db diagram: https://dbdiagram.io/d/6348dd56f0018a1c5f0037c7
+Link to db diagram: https://dbdiagram.io/d/6355d9f44709410195c4ce31
