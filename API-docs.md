@@ -3,8 +3,6 @@
     * Get all users
 * **GET** - /users/:userId
     * Get user by id
-* **POST** - /users
-    * Create new user
 * **PUT/PATCH** - /users/:userId
     * Update user information (username, first/last name, email, etc.)
 * **DELETE** - /users/:userId
