@@ -9,9 +9,9 @@
     * Log into the existing user
 * **POST** - /auth/sign_up
     * Create a new user 
-* **PUT/PATCH** - /users/:userId
+* **PUT/PATCH** - /users
     * Update user information (username, first/last name, email, etc.)
-* **DELETE** - /users/:userId
+* **DELETE** - /users
     * Delete user
 
 ## Messages
