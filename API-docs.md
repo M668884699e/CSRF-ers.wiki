@@ -9,7 +9,7 @@
     * Log into the existing user
 * **POST** - /auth/sign_up
     * Create a new user 
-* **PUT/PATCH** - /users
+* **PUT** - /users
     * Update user information (username, first/last name, email, etc.)
 * **DELETE** - /users
     * Delete user
@@ -17,7 +17,7 @@
 ## Messages
 * **POST** - /messages
     * Create new message
-* **PUT/PATCH** - /messages/:messageId
+* **PUT** - /messages/:messageId
     * Update sent message
 * **DELETE** - /messages/:messageId
     * Delete message
@@ -36,7 +36,7 @@
     * Create a new channel
 * **POST** - /channels/:channelId/users/:userId
     * Add a new user to the channel
-* **PUT/PATCH** - /channels/:channelId
+* **PUT** - /channels/:channelId
     * Update channel settings
 * **DELETE** - /channels/:channelId
     * Delete channel
@@ -53,7 +53,7 @@
     * Get all messages in a DirectMessageRoom
 * **POST** - /dmr
     * Create new DirectMessageRoom
-* **PUT/PATCH** - /dmr/:dmrId
+* **PUT** - /dmr/:dmrId
     * Update DirectMessageRoom settings
 * **DELETE** - /dmr/:dmrId
     * Delete DirectMessageRoom
@@ -84,6 +84,6 @@ __GET__ /notifications/:notificationId
 
 Read the symbol notification
 
-__PUT/PATCH__ /notifications/:notificationId
+__PUT__ /notifications/:notificationId
 
 Update: remove the notification symbol once read as seen, change notification sound, and change notification settings.
