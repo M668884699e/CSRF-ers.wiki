@@ -3,12 +3,6 @@
     * Get all users
 * **GET** - /users/:userId
     * Get user by id
-* **GET** - /users/:userId/messages
-    * Get all user messages
-* **GET** - /user/:userId/dmr
-    * Get all DirectMessageRooms user is a part of
-* **GET** - /user/:userId/channels
-    * Get all Channels user is a part of
 * **POST** - /users
     * Create new user
 * **PUT/PATCH** - /users/:userId
