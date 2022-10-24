@@ -19,6 +19,8 @@
     * Delete user
 
 ## Messages
+* **GET** - /messages
+    * Get all available messages
 * **POST** - /messages
     * Create new message
 * **PUT** - /messages/:messageId
