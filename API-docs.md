@@ -1,4 +1,8 @@
 ## Users
+* **GET** - /authenticate
+    * Verify user authentication
+* **GET** - /unauthorized
+    * Respond user as unauthorized
 * **GET** - /users
     * Get all users
 * **GET** - /users/current
