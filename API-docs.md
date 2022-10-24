@@ -5,9 +5,9 @@
     * Get user by id
 * **GET** - /users/logout
     * Log out of the current user
-* **POST** - /users/log_in
+* **POST** - /users/login
     * Log into the existing user
-* **POST** - /users/sign_up
+* **POST** - /users/signup
     * Create a new user 
 * **PUT** - /users
     * Update user information (username, first/last name, email, etc.)
