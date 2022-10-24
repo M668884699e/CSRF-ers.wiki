@@ -3,11 +3,16 @@
     * Get all users
 * **GET** - /users/:userId
     * Get user by id
+* **GET** - /auth/logout
+    * Log out of the current user
+* **POST** - /auth/log_in
+    * Log into the existing user
+* **POST** - /auth/sign_up
+    * Create a new user 
 * **PUT/PATCH** - /users/:userId
     * Update user information (username, first/last name, email, etc.)
 * **DELETE** - /users/:userId
     * Delete user
-
 
 ## Messages
 * **POST** - /messages
