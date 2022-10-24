@@ -3,11 +3,11 @@
     * Get all users
 * **GET** - /users/current
     * Get user by id
-* **GET** - /auth/logout
+* **GET** - /users/logout
     * Log out of the current user
-* **POST** - /auth/log_in
+* **POST** - /users/log_in
     * Log into the existing user
-* **POST** - /auth/sign_up
+* **POST** - /users/sign_up
     * Create a new user 
 * **PUT** - /users
     * Update user information (username, first/last name, email, etc.)
