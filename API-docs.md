@@ -1,7 +1,7 @@
 ## Users
 * **GET** - /users
     * Get all users
-* **GET** - /users/:userId
+* **GET** - /users/current
     * Get user by id
 * **GET** - /auth/logout
     * Log out of the current user
